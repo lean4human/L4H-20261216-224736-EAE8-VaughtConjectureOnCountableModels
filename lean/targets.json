@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224736-EAE8-VaughtConjectureOnCountableModels",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5964ea1d020246ab6ba9a5b9765e2d92dad4881e2688fc898c5499b30c8d56f1",
+      "source": {
+        "revision": "32606f1ed5329b2c7c5a0c881d7e848af5fa8515",
+        "path": "README.md",
+        "sha256": "a58bc785c684d3f95b40e402c159714f9d67e4eac3827cf4def5de93c8ab7e09",
+        "authors": [
+          "Robert L. Vaught"
+        ],
+        "locator": "Vaught, Infinitistic Methods (1961), p. 320 (quoted in Ackerman, Freer and Knight, Question 1.1). First-order cardinality formulation in Kurilić, arXiv:1905.05531v1, p. 1, Section 1, first paragraph.",
+        "prior_credit": "Robert L. Vaught posed the original question. Miloš S. Kurilić states the first-order cardinality formulation. The Formal Conjectures Authors supplied the bundled-model quotient adapted here."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a complete first-order theory $T$ in a countable language $L$, let $I_{\\leq\\aleph_0}(T)$ be the number of isomorphism classes of countable models of $T$. Must this cardinal be at most countable or equal to the continuum?\n\n$$I_{\\leq\\aleph_0}(T)\\leq\\aleph_0\\;\\lor\\; I_{\\leq\\aleph_0}(T)=2^{\\aleph_0}$$",
+          "title": "Vaught’s Conjecture on Countable Models",
+          "value": "The formal target specifies the class being counted by taking the quotient of countable models of the same theory by structure isomorphism. The two cardinal alternatives can then be stated for a single quotient."
+        },
+        "zh": {
+          "statement": "设 $T$ 是可数语言 $L$ 中的完备一阶理论，记 $I_{\\leq\\aleph_0}(T)$ 为 $T$ 的可数模型的同构类数。这个基数是否必定至多可数或恰等于连续统基数？\n\n$$I_{\\leq\\aleph_0}(T)\\leq\\aleph_0\\;\\lor\\; I_{\\leq\\aleph_0}(T)=2^{\\aleph_0}$$",
+          "title": "完备一阶理论可数模型的 Vaught 猜想",
+          "value": "形式化目标明确了计数对象。先对同一理论的可数模型按结构同构取商，再对这个商类型的基数写出猜想中的两种可能。"
+        }
+      }
+    }
+  }
 }
